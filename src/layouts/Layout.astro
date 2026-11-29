@@ -1,0 +1,26 @@
+---
+import Header from '../components/Header.astro';
+const { title = 'Alejandro' } = Astro.props;
+---
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>{title}</title>
+    <link rel="icon" href="/assets/logo-oscuro.png" />
+  </head>
+  <body>
+    <Header />
+    <main>
+      <slot />
+    </main>
+  </body>
+</html>
+
+<style is:global>
+  html { scroll-behavior: smooth; scroll-padding-top: var(--hdr-h-scroll); }
+  body { margin: 0; font-family: system-ui, sans-serif; color: #3a342d; background: #f6f1e8; }
+  main { padding-top: var(--hdr-h); }
+</style>

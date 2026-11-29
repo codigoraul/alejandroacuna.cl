@@ -1,0 +1,81 @@
+---
+const links = [
+  { href: '#fotos', label: 'Fotos' },
+  { href: '#videos', label: 'Videos' },
+];
+---
+<header class="site-header" id="site-header">
+  <a class="site-logo" href="/" aria-label="Alejandro — inicio">
+    <img class="logo-claro" src="/assets/logo-claro.webp" alt="Alejandro" width="1032" height="402" />
+    <img class="logo-oscuro" src="/assets/logo-oscuro.webp" alt="" width="1053" height="386" aria-hidden="true" />
+  </a>
+  <nav class="site-nav" aria-label="Principal">
+    {links.map((l) => <a href={l.href}>{l.label}</a>)}
+  </nav>
+</header>
+
+<style is:global>
+  :root {
+    --hdr-h: 100px;
+    --hdr-h-scroll: 76px;
+    --gold: #f3e3c3;
+    --ivory: #fbf8f3;
+    --slate: #2f3834;
+    --ink: #3a342d;
+  }
+  .site-header {
+    position: fixed; inset: 0 0 auto 0; z-index: 100;
+    height: var(--hdr-h);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 clamp(16px, 4vw, 48px);
+    background: var(--ivory);
+    border-bottom: 1px solid rgba(60, 52, 40, .10);
+    transition: height .35s ease, background-color .35s ease, border-color .35s ease, box-shadow .35s ease;
+  }
+  .site-header.is-scrolled {
+    height: var(--hdr-h-scroll);
+    background: rgba(47, 56, 52, .96);
+    -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+    border-bottom-color: rgba(243, 227, 195, .22);
+    box-shadow: 0 6px 22px rgba(30, 38, 34, .22);
+  }
+  .site-logo { position: relative; display: block; height: calc(100% - 22px); aspect-ratio: 1032 / 402; flex: none; }
+  .site-logo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; transition: opacity .35s ease; }
+  .site-logo .logo-oscuro { opacity: 0; }
+  .site-header.is-scrolled .logo-claro { opacity: 0; }
+  .site-header.is-scrolled .logo-oscuro { opacity: 1; }
+
+  .site-nav { display: flex; gap: clamp(16px, 3vw, 36px); }
+  .site-nav a {
+    font: 500 .95rem/1 system-ui, -apple-system, "Segoe UI", sans-serif;
+    letter-spacing: .06em; text-transform: uppercase; text-decoration: none;
+    color: var(--ink); transition: color .35s ease;
+  }
+  .site-header.is-scrolled .site-nav a { color: var(--gold); }
+  .site-nav a:hover { opacity: .7; }
+
+  @media (max-width: 600px) {
+    :root { --hdr-h: 76px; --hdr-h-scroll: 62px; }
+    .site-nav { gap: 14px; }
+    .site-nav a { font-size: .78rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .site-header, .site-logo img, .site-nav a { transition: none; }
+  }
+</style>
+
+<script>
+  const header = document.getElementById('site-header');
+  if (header) {
+    const THRESHOLD = 40;
+    let ticking = false;
+    const update = () => {
+      header.classList.toggle('is-scrolled', window.scrollY > THRESHOLD);
+      ticking = false;
+    };
+    window.addEventListener('scroll', () => {
+      if (!ticking) { ticking = true; requestAnimationFrame(update); }
+    }, { passive: true });
+    update();
+  }
+</script>
