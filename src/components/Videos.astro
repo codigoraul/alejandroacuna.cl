@@ -14,7 +14,7 @@ const videos = galeria.videos;
         const listo = Boolean(libraryId && v.id);
         return (
           <figure class="card">
-            <div class="frame" data-embed={listo ? `https://iframe.mediadelivery.net/embed/${libraryId}/${v.id}?autoplay=true&preload=true` : ''}>
+            <div class="frame" data-embed={listo ? `https://iframe.mediadelivery.net/embed/${libraryId}/${v.id}?autoplay=true&preload=true&responsive=true` : ''}>
               <img src={v.poster} alt={v.titulo} loading="lazy" width="1280" height="720" />
               {listo ? (
                 <button class="play" type="button" aria-label={`Reproducir ${v.titulo}`}><span></span></button>
@@ -35,7 +35,7 @@ const videos = galeria.videos;
   .vgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); gap: 24px; }
   .card { margin: 0; }
   .frame { position: relative; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; background: var(--sand-deep); box-shadow: 0 4px 18px rgba(60, 52, 40, .15); }
-  .frame img, .frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 0; }
+  .frame img, .frame :global(iframe) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 0; }
   .play { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: rgba(47, 56, 52, .18); cursor: pointer; display: grid; place-items: center; transition: background-color .25s; }
   .play:hover { background: rgba(47, 56, 52, .32); }
   .play span { width: 72px; height: 72px; border-radius: 50%; background: rgba(251, 248, 243, .92); position: relative; }
