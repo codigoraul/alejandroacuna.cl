@@ -16,11 +16,31 @@ const { title = 'Alejandro' } = Astro.props;
     <main>
       <slot />
     </main>
+    <footer class="site-footer">
+      <p>Con cariño, la familia</p>
+    </footer>
   </body>
 </html>
 
 <style is:global>
+  :root {
+    --ivory: #fbf8f3;
+    --sand: #efe6d6;
+    --sand-deep: #e3d6bf;
+    --olive: #7d8466;
+    --slate: #55697a;
+    --text: #3a342d;
+    --muted: #7a7266;
+    --serif: Georgia, "Times New Roman", serif;
+  }
   html { scroll-behavior: smooth; scroll-padding-top: var(--hdr-h-scroll); }
-  body { margin: 0; font-family: system-ui, sans-serif; color: #3a342d; background: #f6f1e8; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--text); background: var(--ivory); line-height: 1.6; }
   main { padding-top: var(--hdr-h); }
+  .section { padding: clamp(56px, 9vw, 110px) clamp(16px, 4vw, 48px); }
+  .section-inner { max-width: 1180px; margin: 0 auto; }
+  .section-title { font-family: var(--serif); font-weight: 400; font-size: clamp(1.8rem, 4vw, 2.6rem); text-align: center; margin: 0 0 .4rem; color: var(--text); }
+  .section-lead { text-align: center; color: var(--muted); margin: 0 auto 2.5rem; max-width: 52ch; }
+  .rule { width: 56px; height: 2px; background: var(--olive); border: 0; margin: 0 auto 1.2rem; opacity: .7; }
+  .site-footer { padding: 40px 16px 56px; text-align: center; color: var(--muted); font-family: var(--serif); font-style: italic; background: var(--sand); }
+  .site-footer p { margin: 0; }
 </style>

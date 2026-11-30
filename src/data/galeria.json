@@ -1,0 +1,93 @@
+{
+  "bunnyLibraryId": "",
+  "fotos": [
+    {
+      "src": "/galeria/fotos/foto-01.webp",
+      "thumb": "/galeria/fotos/foto-01-thumb.webp",
+      "alt": "Foto de prueba 1",
+      "w": 1600,
+      "h": 1067,
+      "tw": 400,
+      "th": 267
+    },
+    {
+      "src": "/galeria/fotos/foto-02.webp",
+      "thumb": "/galeria/fotos/foto-02-thumb.webp",
+      "alt": "Foto de prueba 2",
+      "w": 1067,
+      "h": 1600,
+      "tw": 400,
+      "th": 600
+    },
+    {
+      "src": "/galeria/fotos/foto-03.webp",
+      "thumb": "/galeria/fotos/foto-03-thumb.webp",
+      "alt": "Foto de prueba 3",
+      "w": 1600,
+      "h": 1200,
+      "tw": 400,
+      "th": 300
+    },
+    {
+      "src": "/galeria/fotos/foto-04.webp",
+      "thumb": "/galeria/fotos/foto-04-thumb.webp",
+      "alt": "Foto de prueba 4",
+      "w": 1200,
+      "h": 1600,
+      "tw": 400,
+      "th": 533
+    },
+    {
+      "src": "/galeria/fotos/foto-05.webp",
+      "thumb": "/galeria/fotos/foto-05-thumb.webp",
+      "alt": "Foto de prueba 5",
+      "w": 1600,
+      "h": 1067,
+      "tw": 400,
+      "th": 267
+    },
+    {
+      "src": "/galeria/fotos/foto-06.webp",
+      "thumb": "/galeria/fotos/foto-06-thumb.webp",
+      "alt": "Foto de prueba 6",
+      "w": 1600,
+      "h": 900,
+      "tw": 400,
+      "th": 225
+    },
+    {
+      "src": "/galeria/fotos/foto-07.webp",
+      "thumb": "/galeria/fotos/foto-07-thumb.webp",
+      "alt": "Foto de prueba 7",
+      "w": 1067,
+      "h": 1600,
+      "tw": 400,
+      "th": 600
+    },
+    {
+      "src": "/galeria/fotos/foto-08.webp",
+      "thumb": "/galeria/fotos/foto-08-thumb.webp",
+      "alt": "Foto de prueba 8",
+      "w": 1600,
+      "h": 1200,
+      "tw": 400,
+      "th": 300
+    },
+    {
+      "src": "/galeria/fotos/foto-09.webp",
+      "thumb": "/galeria/fotos/foto-09-thumb.webp",
+      "alt": "Foto de prueba 9",
+      "w": 1600,
+      "h": 1067,
+      "tw": 400,
+      "th": 267
+    }
+  ],
+  "videos": [
+    {
+      "id": "",
+      "titulo": "Video de prueba",
+      "poster": "/galeria/posters/prueba.webp"
+    }
+  ]
+}
