@@ -1,5 +1,5 @@
 {
-  "bunnyLibraryId": "",
+  "bunnyLibraryId": "825793",
   "fotos": [
     {
       "src": "/galeria/fotos/foto-01.webp",
@@ -85,8 +85,8 @@
   ],
   "videos": [
     {
-      "id": "",
-      "titulo": "Video de prueba",
+      "id": "597886dc-b28b-4105-9aa5-33ea5995bfb0",
+      "titulo": "Navidad",
       "poster": "/galeria/posters/prueba.webp"
     }
   ]
